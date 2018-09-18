@@ -4,4 +4,4 @@
 
 ## Methods
 
-    * ICommandSender getServerCommandSender() - Gets a command sender wrapping the Minecraft server
+* ICommandSender getServerCommandSender() - Gets a command sender wrapping the Minecraft server
