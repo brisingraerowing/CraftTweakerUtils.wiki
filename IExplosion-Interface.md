@@ -4,6 +4,6 @@
 
 ## Methods
 
-    * IEntityLivingBase getExplosivePlacedBy()
-    * IBlockPos[] getAffectedBlockPositions()
-    * IVector3d getPosition()
+* IEntityLivingBase getExplosivePlacedBy()
+* IBlockPos[] getAffectedBlockPositions()
+* IVector3d getPosition()
