@@ -22,4 +22,5 @@ TYPE is replaced with the respective available types.
 * tanh - double -> double
 * sqrt - double -> double
 * random - returns a double
-* round - comes in float -> int and double -> long versions.
+* round - comes in float -> int and double -> long versions
+* clamp - comes in float, double, int and long versions
